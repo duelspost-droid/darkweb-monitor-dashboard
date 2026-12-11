@@ -2,7 +2,7 @@
 import type { BreachScan } from "@/lib/types/breachMonitor";
 
 export const breachScan: BreachScan = {
-  "generatedAt": "2026-12-10T05:50:55.133Z",
+  "generatedAt": "2026-12-11T07:42:44.490Z",
   "source": "Supabase",
   "status": "ok",
   "isDemo": false,
